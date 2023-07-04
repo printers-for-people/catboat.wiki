@@ -36,17 +36,3 @@ Open the KIAUH menu and do the following:
 
 You will want to rebuild and reinstall the Klipper firmware.
 KIAUH should have instructions on how to do this.
-
-# Step 5: Put Moonraker in debug mode
-
-Moonraker will mark the Catboat install as an invalid version of Klipper.
-You can ignore this, but if you want to use Moonraker to update Klipper you can do this step.
-
-SSH in to your KIAUH device and run the following commands:
-
-```
-sudo sed -i 's/MOONRAKER_ARGS="\(.*\)"/MOONRAKER_ARGS="\1 -g"/g' printer_data/systemd/moonraker.env
-sudo systemctl restart moonraker
-```
-
-This will add the "-g" option to the Moonraker environment file then restart Moonraker.
