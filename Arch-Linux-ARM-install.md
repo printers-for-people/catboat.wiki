@@ -29,6 +29,10 @@ This guide assumes some basic familiarity with [Arch Linux ARM][alarm]. In parti
 3. Check that the Catboat unit is active using `systemctl status catboat`.
 4. Ensure that the unit runs at startup with `sudo systemctl enable catboat`.
 
-From here, you can now set up the rest.
+From here, you can now set up the rest. In particular, you will still need to:
+
+* Set up Moonraker.
+* Make a proper configuration file for your board.
+* Set up some kind of front-end (Mainsail, Fluidd or Klipper Screen).
 
 [alarm]: https://archlinuxarm.org/
