@@ -4,4 +4,5 @@ This is the Catboat wiki. Hopefully it should provide some useful information.
 
 Want to install Catboat? Try one of these:
 
-[[KIAUH Install]]
+* [[KIAUH Install]]
+* [[Arch Linux ARM install]]
