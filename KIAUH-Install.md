@@ -6,7 +6,7 @@ Download, install and setup KIAUH as you usually would.
 
 See the [KIAUH GitHub project](https://github.com/th33xitus/kiauh) for full details.
 
-# Step 2b: Switch to Catboat (KIAUH v6)
+# Step 2: Switch to Catboat (KIAUH v6)
 
 Open the KIAUH menu and do the following:
 
@@ -19,7 +19,7 @@ Open the KIAUH menu and do the following:
 * Select the new repository
 * Go back to the main menu, you're done
 
-# Step 2a: Switch to Catboat (KIAUH v5)
+# Step 2: Switch to Catboat (KIAUH v5)
 
 SSH in to your KIAUH device and run the following commands:
 
